@@ -1,0 +1,138 @@
+.movie-details-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 30px;
+}
+
+.movie-cast-heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1e293b;
+  margin: 40px 0 20px;
+}
+
+.movie-cast-list-container {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 0;
+  margin: 30px 0 0;
+}
+
+.failure-container {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.failure-img {
+  width: 300px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.faillure-heading {
+  font-size: 32px;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.faillure-content {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 500px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.retry-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.retry-btn:hover {
+  background-color: #1d4ed8;
+}
+
+[data-testid='loader'] {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+  .movie-details-container {
+    padding: 20px;
+  }
+
+  .movie-cast-heading {
+    font-size: 26px;
+    margin: 30px 0 16px;
+  }
+
+  .movie-cast-list-container {
+    gap: 16px;
+  }
+
+  .failure-img {
+    width: 220px;
+  }
+
+  .faillure-heading {
+    font-size: 26px;
+  }
+
+  .faillure-content {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 576px) {
+  .movie-details-container {
+    padding: 15px;
+  }
+
+  .movie-cast-heading {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .movie-cast-list-container {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .failure-img {
+    width: 180px;
+  }
+
+  .faillure-heading {
+    font-size: 22px;
+  }
+
+  .faillure-content {
+    font-size: 14px;
+  }
+
+  .retry-btn {
+    width: 120px;
+    padding: 10px;
+  }
+}

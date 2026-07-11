@@ -1,0 +1,50 @@
+.cast-item {
+  list-style-type: none;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px;
+  text-align: center;
+}
+
+.cast-profile {
+  width: 180px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.character-name {
+  font-size: 15px;
+  color: #64748b;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .cast-item {
+    width: 140px;
+    margin: 10px;
+  }
+
+  .cast-profile {
+    width: 140px;
+    height: 190px;
+  }
+
+  .profile-name {
+    font-size: 16px;
+  }
+
+  .character-name {
+    font-size: 14px;
+  }
+}

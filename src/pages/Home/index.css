@@ -1,0 +1,105 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 30px;
+}
+
+.home-list-container {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.failure-container {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.failure-img {
+  width: 300px;
+  max-width: 90%;
+  margin-bottom: 20px;
+}
+
+.faillure-heading {
+  font-size: 32px;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.faillure-content {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 500px;
+  margin-bottom: 24px;
+}
+
+.retry-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 28px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background-color: #1d4ed8;
+}
+
+[data-testid='loader'] {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+  .home-container {
+    padding: 20px;
+  }
+
+  .home-list-container {
+    gap: 16px;
+  }
+
+  .faillure-heading {
+    font-size: 24px;
+  }
+
+  .faillure-content {
+    font-size: 16px;
+  }
+
+  .failure-img {
+    width: 220px;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 576px) {
+  .home-container {
+    padding: 15px;
+  }
+
+  .home-list-container {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .retry-btn {
+    width: 140px;
+  }
+}
